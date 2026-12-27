@@ -1,0 +1,15 @@
+Mac iPad Control
+Copyright (c) 2026 mac-ipad-control contributors
+
+The integration is built for iPad & iPhone Use, Copyright (c) 2026 qianfengXY.
+The MIT license and upstream copyright notice are retained in LICENSE.
+Upstream project: https://github.com/qianfengXY/ipad-iphone-use
+Pinned commit: 73e7ca2e92d50e629fb76f95324e0e2a8b386191
+
+The build script makes a local copy of a separately installed upstream app
+and compiles a modified menu app and Bluetooth publisher. The original
+frameworks, bundled Python and Expat keep their own license notices in the
+local application. The source distribution includes no upstream binaries.
+
+This independent project is not endorsed by Apple, Tencent, OpenAI or the
+upstream maintainers. Product names belong to their respective owners.

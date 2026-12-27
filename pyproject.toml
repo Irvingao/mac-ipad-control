@@ -1,0 +1,30 @@
+[project]
+name = "mac-ipad-control"
+description = "Local USB screen verification and Bluetooth pointer control for Codex on macOS"
+version = "1.0.0"
+requires-python = ">=3.9"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "mac-ipad-control contributors"}]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Irvingao/mac-ipad-control"
+Issues = "https://github.com/Irvingao/mac-ipad-control/issues"
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP", "RUF100"]
+ignore = ["E501"]
+
+[tool.coverage.run]
+branch = true
+source = ["ipad_control"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
